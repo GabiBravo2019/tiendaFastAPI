@@ -1,0 +1,17 @@
+FastAPI
+uvicorn[standard]
+SQLAlchemy
+#psycopg2-binary==2.9.10
+psycopg[binary]
+pydantic
+pydantic-settings
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+redis==5.0.1
+aioredis==2.0.1
+pytest==7.4.3
+httpx==0.25.1
+alembic==1.12.1
+python-multipart==0.0.6
+email-validator==2.1.0
